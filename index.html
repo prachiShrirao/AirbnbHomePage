@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airbnb</title>
+    <script src="properties.js"></script>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="header-container">
+        <nav class="navbar">
+            <div class="logo">
+              <img class="logo_img" src="https://download.logo.wine/logo/Airbnb/Airbnb-Logo.wine.png" alt="logo">
+            </div>
+            <div class="nav-links">
+                <a href="#" class="nav-link">Homes</a>
+                <a href="#" class="nav-link">Experiences</a>
+                <a href="#" class="nav-link">Airbnb your home</a>
+            </div>
+        </nav>
+
+        <div class="search-container">
+            <div class="search-bar">
+                <div class="search-item">
+                    <div class="search-label">Where</div>
+                    <div class="search-value">Search destinations</div>
+                </div>
+                <div class="search-item">
+                    <div class="search-label">Check in</div>
+                    <div class="search-value">Add dates</div>
+                </div>
+                <div class="search-item">
+                    <div class="search-label">Check out</div>
+                    <div class="search-value">Add dates</div>
+                </div>
+                <div class="search-item">
+                    <div class="search-label">Who</div>
+                    <div class="search-value">Add guests</div>
+                </div>
+                <div class="search-button">
+                    <!-- Replace with your search icon -->
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="categories-container">
+      <div class="categories-header">
+          <h2 class="categories-title">Browse by category</h2>
+          <button class="filters-button">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M5 8H11" stroke="#222222" stroke-linecap="round"/>
+                  <path d="M2 5H14" stroke="#222222" stroke-linecap="round"/>
+                  <path d="M8 11H14" stroke="#222222" stroke-linecap="round"/>
+              </svg>
+              Filters
+          </button>
+      </div>
+      <div class="categories-grid">
+        <div class="category-item">
+            <img src="i9.jpeg" alt="Amazing views" class="category-icon">
+            <span class="category-name">Amazing views</span>
+        </div>
+        <div class="category-item">
+            <img src="i7.jpeg" alt="Amazing pools" class="category-icon">
+            <span class="category-name">Amazing pools</span>
+        </div>
+        <div class="category-item">
+            <img src="i1.jpeg" alt="Farms" class="category-icon">
+            <span class="category-name">Farms</span>
+        </div>
+        <div class="category-item">
+            <img src="i6.jpeg" alt="Treehouse" class="category-icon">
+            <span class="category-name">Treehouse</span>
+        </div>
+        <div class="category-item">
+            <img src="i11.jpeg" alt="OMG!" class="category-icon">
+            <span class="category-name">OMG!</span>
+        </div>
+        <div class="category-item">
+            <img src="i10.jpeg" alt="Beachfront" class="category-icon">
+            <span class="category-name">Beachfront</span>
+        </div>
+        <div class="category-item">
+            <img src="i5.jpeg" alt="OMG!" class="category-icon">
+            <span class="category-name">Mansions</span>
+        </div>
+        <div class="category-item">
+            <img src="i4.jpeg" alt="Cabins" class="category-icon">
+            <span class="category-name">Cabins</span>
+        </div>
+        <div class="category-item">
+            <img src="i3.jpeg" alt="Bed & Breakfasts" class="category-icon">
+            <span class="category-name">Bed & Breakfasts</span>
+        </div>
+    </div>
+    
+    <div class="taxes-toggle">
+        <input type="checkbox" id="display-taxes">
+        <label for="display-taxes">Display total before taxes</label>
+    </div>
+</div>
+
+
+<div class="listings-container">
+  <h2 class="section-title">Guest favorites</h2>
+
+  <div class="listings-grid">
+
+    <!-- Property 1: Udaipur -->
+    <a href="property.html?id=udaipur" class="property-link">
+      <div class="property-card">
+        <div class="image-container">
+          <div class="guest-favorite-badge">Guest favorite</div>
+          <img src="d1.webp" alt="Udaipur property" class="property-image">
+        </div>
+        <div class="property-details">
+          <div class="property-rating">
+            <span class="rating-value">★ 5.0</span>
+          </div>
+          <h3 class="property-location">Udaipur, India</h3>
+          <p class="property-features">City views</p>
+          <p class="property-dates">1-6 Apr</p>
+          <p class="property-price">₹23,758 night</p>
+        </div>
+      </div>
+    </a>
+
+    <!-- Property 2: Pimplad Nashik -->
+    <a href="property.html?id=nashik" class="property-link">
+      <div class="property-card">
+        <img src="d2.webp" alt="Pimplad Nashik property" class="property-image">
+        <div class="property-details">
+          <div class="property-rating">
+            <span class="rating-value">★ 5.0</span>
+          </div>
+          <h3 class="property-location">Pimplad Nashik, India</h3>
+          <p class="property-features">Lake and garden views</p>
+          <p class="property-dates">7-12 Apr</p>
+          <p class="property-price">₹18,054 night</p>
+        </div>
+      </div>
+    </a>
+
+    <!-- Property 3: Mahagaon -->
+    <a href="property.html?id=mahagaon" class="property-link">
+      <div class="property-card">
+        <img src="d3.webp" alt="Mahagaon property" class="property-image">
+        <div class="property-details">
+          <div class="property-rating">
+            <span class="rating-value">★ 5.0</span>
+          </div>
+          <h3 class="property-location">Mahagaon, India</h3>
+          <p class="property-features">Mountain and valley views</p>
+          <p class="property-dates">2 May</p>
+          <p class="property-price">₹21,000 night</p>
+        </div>
+      </div>
+    </a>
+
+    <!-- Property 4: Karjat -->
+    <a href="property.html?id=karjat" class="property-link">
+      <div class="property-card">
+        <img src="d4.webp" alt="Karjat property" class="property-image">
+        <div class="property-details">
+          <div class="property-rating">
+            <span class="rating-value">★ 4.9</span>
+          </div>
+          <h3 class="property-location">Karjat, India</h3>
+          <p class="property-features">Mountain and garden views</p>
+          <p class="property-dates">6-11 Apr</p>
+          <p class="property-price">₹3,743 night</p>
+        </div>
+      </div>
+    </a>
+
+  </div>
+</div>
+
+  <button class="fixed">Show map</button>
+
+</body>
+</html>
